@@ -1,9 +1,7 @@
 import './style.css';
-import {drawCourtyard, drawFallback, renderSculpture} from './scene.js';
 
-drawCourtyard(document.querySelector('#courtyard'));
-drawFallback(document.querySelector('#sculpture-fallback'));
-renderSculpture(document.querySelector('#sculpture')).then(ok=>{if(ok)document.querySelector('#sculpture-fallback').hidden=true;}).catch(()=>{});
+const canvas = document.querySelector('#sculpture');
+import('./scene.js').then(({renderCourtyard}) => renderCourtyard(canvas)).catch(error => console.warn('The courtyard could not render.', error));
 
 const sections=[
 ['universities','Universities','Explore Korean architecture institutions and program profiles.'],
