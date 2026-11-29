@@ -1,0 +1,24 @@
+# Unreviewed local data and acquisition outputs
+/release/
+/data/
+/baseline/
+/cache/
+/outputs/
+*.zip
+*.sqlite
+*.sqlite3
+*.db
+*.jsonl
+SOURCE_REGISTRY.csv
+FAILED_SOURCES.csv
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+out/
+dist/
+coverage/
+__pycache__/
+*.pyc
+.venv/
